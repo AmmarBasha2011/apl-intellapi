@@ -1,20 +1,20 @@
 {
-  "name": "intellapi",
-  "package": "intellapi",
-  "version": "1.0.0",
-  "title": "مكتبة intellapi للغة APL",
-  "description": "مكتبة intellapi للغة APL. كلمات عربية للغة APL تلف حزمة intellapi.",
-  "entry": "intellapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "intellapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "intellapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-intellapi"
+ "name": "intellapi",
+ "package": "intellapi",
+ "version": "1.0.0",
+ "title": "مكتبة intellapi للغة APL",
+ "description": "توليد توثيق الواجهات بالذكاء الاصطناعي بأسماء عربية: إعدادات المشروع ومفاتيح الواجهة.",
+ "entry": "intellapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "intellapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "intellapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-intellapi"
 }
